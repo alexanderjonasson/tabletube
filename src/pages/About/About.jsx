@@ -24,40 +24,39 @@ function About() {
 
           <section>
             <p>
-              TableTube is a Warhammer-inspired YouTube experience built for
-              fans of tabletop gaming. Explore videos about gaming,
-              entertainment, music, and lore, or search for your favorite
-              content, all in one place dedicated to the hobby.
+              I built TableTube as a course project: a YouTube client for
+              people who would rather watch Warhammer and tabletop videos than
+              anything else. The categories in the sidebar are fixed searches
+              for gaming, entertainment, music and lore, and the search box
+              takes anything else.
             </p>
           </section>
 
           <section>
-            <h2>How It Works</h2>
+            <h2>How it works</h2>
             <p>
-              Videos are fetched using the YouTube Data API and played through
-              YouTube's embedded player. Each video page includes channel
-              information, top-rated comments, and related videos.
+              Videos come from the YouTube Data API and play in YouTube's own
+              embedded player. A video page shows the channel, the comments with
+              the most likes, and related videos.
             </p>
           </section>
 
           <section>
-            <h2>Technology</h2>
+            <h2>Saving the quota</h2>
             <p>
-              TableTube is built with React, React Router, and Vite. To make
-              efficient use of the YouTube API's daily quota, searches are
-              debounced, ongoing requests are cancelled when a new search
-              begins, and results are cached for 15 minutes. If the quota is
-              exceeded, a clear error message is displayed while previously
-              cached results remain available.
+              A free API key gets 10,000 quota units a day, and every search
+              costs 100 of them. So the search waits until you stop typing, a
+              new search cancels the one still loading, and results are cached
+              for 15 minutes. When the quota runs out you get a message saying
+              so, and searches that are already cached keep working.
             </p>
           </section>
 
           <section>
             <h2>Design</h2>
             <p>
-              Inspired by the dark, atmospheric world of Warhammer, TableTube
-              combines muted colors, thematic icons, and parchment-inspired
-              elements to create a distinctive browsing experience.
+              Dark like YouTube at night, with parchment, a purity seal and
+              gothic headings taken from the look of Warhammer 40,000.
             </p>
           </section>
 
