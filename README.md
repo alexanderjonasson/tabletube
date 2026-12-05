@@ -6,6 +6,8 @@ By [Alexander Jonasson](https://github.com/alexanderjonasson).
 
 **Live:** [tabletube.vercel.app](https://tabletube.vercel.app)
 
+![The home page: a dark sidebar with categories and lore channels, and a grid of Warhammer 40,000 lore videos](docs/screenshot.png)
+
 ## Features
 
 - Home page with videos grouped by category (Home, Gaming, Entertainment, Music, Lore) plus themed categories in the sidebar
